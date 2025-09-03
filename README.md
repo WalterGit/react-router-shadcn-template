@@ -1,87 +1,109 @@
-# Welcome to React Router!
+# React Router v7 + shadcn/ui Template 🚀
 
-A modern, production-ready template for building full-stack React applications using React Router.
+Um template moderno e pronto para produção com React Router v7, TypeScript, Tailwind CSS e shadcn/ui.
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+[![Use this template](https://img.shields.io/badge/Use%20this%20template-2ea44f?style=for-the-badge)](https://github.com/new?template_name=react-router-shadcn-template&template_owner=SEU-USUARIO)
 
-## Features
+## ✨ Features Incluídas
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+- 🚀 **React Router v7** com SSR configurado
+- 💎 **TypeScript** com modo strict
+- 🎨 **Tailwind CSS v4** com CSS variables
+- 🧩 **shadcn/ui** componentes prontos (New York style)
+- 🌙 **Dark Mode** completo com persistência em localStorage
+- ⚡ **Biome** para linting e formatação rápida
+- 📁 **Flat Routes** convenção de roteamento
+- 🔥 **HMR** Hot Module Replacement
+- 📦 **Build otimizado** para produção
 
-## Getting Started
+## 🚀 Como Usar Este Template
 
-### Installation
+### 1. Crie um novo repositório usando o template
 
-Install the dependencies:
-
-```bash
-npm install
-```
-
-### Development
-
-Start the development server with HMR:
+Clique no botão "Use this template" no GitHub ou use:
 
 ```bash
-npm run dev
+# Com degit
+npx degit seu-usuario/react-router-shadcn-template meu-app
+
+# Ou clone direto
+git clone https://github.com/seu-usuario/react-router-shadcn-template.git meu-app
+cd meu-app
+rm -rf .git && git init
 ```
 
-Your application will be available at `http://localhost:5173`.
-
-## Building for Production
-
-Create a production build:
+### 2. Instale as dependências
 
 ```bash
-npm run build
+pnpm install
+# ou npm install / yarn install
 ```
 
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
+### 3. Inicie o desenvolvimento
 
 ```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
+pnpm dev
 ```
 
-The containerized application can be deployed to any platform that supports Docker, including:
+Aplicação disponível em `http://localhost:5173`
 
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
+## 📝 Scripts Disponíveis
 
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
+```bash
+pnpm dev        # Servidor de desenvolvimento
+pnpm build      # Build de produção
+pnpm start      # Rodar build de produção
+pnpm typecheck  # Verificar tipos TypeScript
+pnpm lint       # Verificar código com Biome
+pnpm lint:fix   # Corrigir problemas automaticamente
+pnpm format     # Formatar código
 ```
 
-## Styling
+## 📂 Estrutura do Projeto
 
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
+```
+app/
+├── components/
+│   ├── ui/           # Componentes shadcn/ui
+│   └── *.tsx         # Seus componentes
+├── routes/
+│   └── _dashboard+/  # Exemplo de rota com layout
+├── lib/
+│   └── utils.ts      # Utilitários (cn, etc)
+├── hooks/            # Custom hooks
+└── app.css          # Estilos globais
+```
+
+## 🎨 Personalizando o Template
+
+### Temas
+- Edite as variáveis CSS em `app/app.css`
+- Use o [shadcn/ui themes](https://ui.shadcn.com/themes) para gerar novos temas
+
+### Adicionar Componentes
+```bash
+# Use o shadcn/ui CLI (em breve)
+# Por enquanto, copie de https://ui.shadcn.com/docs/components
+```
+
+### Rotas
+Crie arquivos em `app/routes/` seguindo a convenção flat routes:
+- `about.tsx` → `/about`
+- `blog.index.tsx` → `/blog`
+- `blog.$slug.tsx` → `/blog/:slug`
+- `_dashboard+/settings.tsx` → `/settings` (com layout)
+
+## 🤝 Contribuindo
+
+Contribuições são bem-vindas! Sinta-se à vontade para:
+- Reportar bugs
+- Sugerir features
+- Enviar PRs
+
+## 📄 Licença
+
+MIT
 
 ---
 
-Built with ❤️ using React Router.
+Feito com ❤️ para a comunidade React Router

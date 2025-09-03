@@ -2,7 +2,7 @@
 
 Um template moderno e pronto para produção com React Router v7, TypeScript, Tailwind CSS e shadcn/ui.
 
-[![Use this template](https://img.shields.io/badge/Use%20this%20template-2ea44f?style=for-the-badge)](https://github.com/new?template_name=react-router-shadcn-template&template_owner=SEU-USUARIO)
+[![Use this template](https://img.shields.io/badge/Use%20this%20template-2ea44f?style=for-the-badge)](https://github.com/new?template_name=react-router-shadcn-template&template_owner=WalterGit)
 
 ## ✨ Features Incluídas
 
@@ -24,10 +24,10 @@ Clique no botão "Use this template" no GitHub ou use:
 
 ```bash
 # Com degit
-npx degit seu-usuario/react-router-shadcn-template meu-app
+npx degit WalterGit/react-router-shadcn-template meu-app
 
 # Ou clone direto
-git clone https://github.com/seu-usuario/react-router-shadcn-template.git meu-app
+git clone https://github.com/WalterGit/react-router-shadcn-template.git meu-app
 cd meu-app
 rm -rf .git && git init
 ```
